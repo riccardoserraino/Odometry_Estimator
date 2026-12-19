@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or build on this work, please cite it as below."
+type: software
+title: "Odometry Estimator - Skid Steering"
+abstract: "ROS 2 package for wheel odometry of the Agile-X Bunker Pro skid-steering tracked robot, with a ground-truth error evaluation node. First Robotics Project, Politecnico di Milano."
+authors:
+  - family-names: "Serraino"
+    given-names: "Riccardo"
+  - family-names: "Livi"
+    given-names: "Giuliano"
+  - family-names: "Giovanelli"
+    given-names: "Matteo"
+date-released: 2026-04-30
+repository-code: "https://github.com/riccardoserraino/Odometry_Estimator"
+license: MIT
